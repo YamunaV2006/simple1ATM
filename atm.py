@@ -33,6 +33,12 @@ class ATM:
             self.balance -= amount
             print(f"₹{amount} withdrawn successfully.\n")
 
+    def change_pin(self):
+        new_pin = int(input("Enter new PIN: "))
+        self.pin = new_pin
+        print("PIN changed successfully.\n")
+
+
     def menu(self):
         while True:
             print("---- ATM MENU ----")
